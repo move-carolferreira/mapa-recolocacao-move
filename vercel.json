@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/", "destination": "https://moveconsultoria.net/move-mais", "permanent": false },
+    { "source": "/:path*", "destination": "https://moveconsultoria.net/move-mais", "permanent": false }
+  ]
+}
